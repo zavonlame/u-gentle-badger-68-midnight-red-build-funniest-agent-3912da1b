@@ -1,0 +1,1 @@
+I told the build it would pass. It stayed red out of spite, the flaky test failed twice for emphasis, and now it's midnight.
